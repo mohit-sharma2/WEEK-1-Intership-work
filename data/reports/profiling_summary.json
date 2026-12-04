@@ -1,0 +1,1042 @@
+{
+  "scms": {
+    "dataset_name": "SCMS Logistics Shipment Benchmark",
+    "source_path": "E:\\week 1 intership\\data\\raw\\scms_logistics_raw.csv",
+    "encoding_used": "utf-8-sig",
+    "row_count": 1250,
+    "column_count": 33,
+    "columns": [
+      "ID",
+      "Project Code",
+      "PQ #",
+      "PO / SO #",
+      "ASN/DN #",
+      "Country",
+      "Managed By",
+      "Fulfill Via",
+      "Vendor INCO Term",
+      "Shipment Mode",
+      "PQ First Sent to Client Date",
+      "PO Sent to Vendor Date",
+      "Scheduled Delivery Date",
+      "Delivered to Client Date",
+      "Delivery Recorded Date",
+      "Product Group",
+      "Sub Classification",
+      "Vendor",
+      "Item Description",
+      "Molecule/Test Type",
+      "Brand",
+      "Dosage",
+      "Dosage Form",
+      "Unit of Measure (Per Pack)",
+      "Line Item Quantity",
+      "Line Item Value",
+      "Pack Price",
+      "Unit Price",
+      "Manufacturing Site",
+      "First Line Designation",
+      "Weight (Kilograms)",
+      "Freight Cost (USD)",
+      "Line Item Insurance (USD)"
+    ],
+    "exact_duplicate_rows": 35,
+    "composite_key_columns": [
+      "ID",
+      "PO / SO #",
+      "ASN/DN #"
+    ],
+    "composite_key_duplicates": 50,
+    "preview_rows": [
+      {
+        "ID": "11140",
+        "Project Code": "100-GH-T30",
+        "PQ #": "PQ-2013",
+        "PO / SO #": "PO-49013",
+        "ASN/DN #": "DN-1409",
+        "Country": "Côte d'Ivoire",
+        "Managed By": "PMO - US",
+        "Fulfill Via": "direct drop",
+        "Vendor INCO Term": "EXW",
+        "Shipment Mode": "Air",
+        "PQ First Sent to Client Date": "08-May-13",
+        "PO Sent to Vendor Date": "2013-05-16",
+        "Scheduled Delivery Date": "15-Jul-13",
+        "Delivered to Client Date": "2013-08-02",
+        "Delivery Recorded Date": "04-Aug-13",
+        "Product Group": "ARV",
+        "Sub Classification": "Adult",
+        "Vendor": "CIPLA LIMITED",
+        "Item Description": "Efavirenz 600mg, Tablets, 30 Tabs",
+        "Molecule/Test Type": "Efavirenz",
+        "Brand": "Generic",
+        "Dosage": "600mg",
+        "Dosage Form": "Tablet",
+        "Unit of Measure (Per Pack)": "30",
+        "Line Item Quantity": "4703",
+        "Line Item Value": "22809.55",
+        "Pack Price": "4.85",
+        "Unit Price": "0.1617",
+        "Manufacturing Site": "Hetero Unit III Hyderabad IN",
+        "First Line Designation": "Yes",
+        "Weight (Kilograms)": "381.9",
+        "Freight Cost (USD)": "1240.48",
+        "Line Item Insurance (USD)": "36.5"
+      },
+      {
+        "ID": "11166",
+        "Project Code": "100-ZA-T39",
+        "PQ #": "PQ-4548",
+        "PO / SO #": "PO-44988",
+        "ASN/DN #": "DN-2495",
+        "Country": "Zambia",
+        "Managed By": "South Africa Field Office",
+        "Fulfill Via": "Direct Drop",
+        "Vendor INCO Term": "FCA",
+        "Shipment Mode": "Truck ",
+        "PQ First Sent to Client Date": "05-Jun-13",
+        "PO Sent to Vendor Date": "12-Jun-13",
+        "Scheduled Delivery Date": "23-Jul-13",
+        "Delivered to Client Date": "2013-07-29",
+        "Delivery Recorded Date": "29-Jul-13",
+        "Product Group": "ARV",
+        "Sub Classification": "Adult",
+        "Vendor": "CIPLA LIMITED",
+        "Item Description": "Efavirenz 600mg, Tablets, 30 Tabs",
+        "Molecule/Test Type": "Efavirenz",
+        "Brand": "Generic",
+        "Dosage": "600mg",
+        "Dosage Form": "Tablet",
+        "Unit of Measure (Per Pack)": "30",
+        "Line Item Quantity": "1454",
+        "Line Item Value": "7051.9",
+        "Pack Price": "4.85",
+        "Unit Price": "0.1617",
+        "Manufacturing Site": "Alere Medical, Japan",
+        "First Line Designation": "No",
+        "Weight (Kilograms)": "See DN-2495 (ID#:11159)",
+        "Freight Cost (USD)": "See DN-2495 (ID#:11159)",
+        "Line Item Insurance (USD)": "11.28"
+      },
+      {
+        "ID": "11087",
+        "Project Code": "100-NG-T60",
+        "PQ #": "PQ-7038",
+        "PO / SO #": "PO-23280",
+        "ASN/DN #": "DN-3330",
+        "Country": "Uganda",
+        "Managed By": "PMO - US",
+        "Fulfill Via": "Direct Drop",
+        "Vendor INCO Term": "exw ",
+        "Shipment Mode": "Truck ",
+        "PQ First Sent to Client Date": "23-Oct-13",
+        "PO Sent to Vendor Date": "14-Nov-13",
+        "Scheduled Delivery Date": "2014-01-11",
+        "Delivered to Client Date": "09-Jan-14",
+        "Delivery Recorded Date": "2014-01-10",
+        "Product Group": "HRDT",
+        "Sub Classification": "HIV test",
+        "Vendor": "Orgenics, Ltd",
+        "Item Description": "Determine HIV-1/2 Ag/Ab Combo, 100 Tests",
+        "Molecule/Test Type": "HIV 1/2",
+        "Brand": "Determine",
+        "Dosage": "N/A",
+        "Dosage Form": "Test kit",
+        "Unit of Measure (Per Pack)": "100",
+        "Line Item Quantity": "3558",
+        "Line Item Value": "313104.0",
+        "Pack Price": "88.0",
+        "Unit Price": "0.88",
+        "Manufacturing Site": "ABBVIE Ludwigshafen Germany",
+        "First Line Designation": "Yes",
+        "Weight (Kilograms)": "764.0",
+        "Freight Cost (USD)": "1184.28",
+        "Line Item Insurance (USD)": "500.97"
+      },
+      {
+        "ID": "10454",
+        "Project Code": "100-HT-T97",
+        "PQ #": "PQ-2880",
+        "PO / SO #": "PO-22511",
+        "ASN/DN #": "DN-1284",
+        "Country": " Uganda ",
+        "Managed By": "South Africa Field Office",
+        "Fulfill Via": "Direct Drop",
+        "Vendor INCO Term": "CIP",
+        "Shipment Mode": "AIR ",
+        "PQ First Sent to Client Date": "2012-07-21",
+        "PO Sent to Vendor Date": "2012/08/16",
+        "Scheduled Delivery Date": "12-Nov-12",
+        "Delivered to Client Date": "02-Dec-12",
+        "Delivery Recorded Date": "05-Dec-12",
+        "Product Group": "ARV",
+        "Sub Classification": "Adult",
+        "Vendor": "CIPLA LIMITED",
+        "Item Description": "Efavirenz 600mg, Tablets, 30 Tabs",
+        "Molecule/Test Type": "Efavirenz",
+        "Brand": "Generic",
+        "Dosage": "600mg",
+        "Dosage Form": "Tablet",
+        "Unit of Measure (Per Pack)": "30",
+        "Line Item Quantity": "6374",
+        "Line Item Value": "30913.9",
+        "Pack Price": "4.85",
+        "Unit Price": "0.1617",
+        "Manufacturing Site": "Aurobindo Unit III, India",
+        "First Line Designation": "Yes",
+        "Weight (Kilograms)": "760.3",
+        "Freight Cost (USD)": "3621.83",
+        "Line Item Insurance (USD)": "49.46"
+      },
+      {
+        "ID": "10327",
+        "Project Code": "100-ZA-T34",
+        "PQ #": "PQ-7547",
+        "PO / SO #": "PO-39693",
+        "ASN/DN #": "DN-3356",
+        "Country": "Vietnam",
+        "Managed By": "South Africa Field Office",
+        "Fulfill Via": "From RDC",
+        "Vendor INCO Term": "CIP",
+        "Shipment Mode": "SEA",
+        "PQ First Sent to Client Date": "09-Sep-13",
+        "PO Sent to Vendor Date": "09/16/2013",
+        "Scheduled Delivery Date": "04-Dec-13",
+        "Delivered to Client Date": "2013-12-06",
+        "Delivery Recorded Date": "2013-12-07",
+        "Product Group": "ARV",
+        "Sub Classification": "Pediatric",
+        "Vendor": "Trinity Biotech, Plc",
+        "Item Description": "Nevirapine 10mg/ml, Oral Susp, 240ml",
+        "Molecule/Test Type": "Nevirapine",
+        "Brand": "Generic",
+        "Dosage": "10mg/ml",
+        "Dosage Form": "Oral suspension",
+        "Unit of Measure (Per Pack)": "240",
+        "Line Item Quantity": "4336",
+        "Line Item Value": "10406.4",
+        "Pack Price": "2.4",
+        "Unit Price": "0.01",
+        "Manufacturing Site": "Aurobindo Unit III, India",
+        "First Line Designation": "Yes",
+        "Weight (Kilograms)": "664.8",
+        "Freight Cost (USD)": "462.01",
+        "Line Item Insurance (USD)": "16.65"
+      }
+    ],
+    "column_profiles": [
+      {
+        "name": "ID",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1200,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "11140",
+          "11166",
+          "11087",
+          "10454"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Project Code",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 423,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "100-GH-T30",
+          "100-ZA-T39",
+          "100-NG-T60",
+          "100-HT-T97"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "PQ #",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1048,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "PQ-2013",
+          "PQ-4548",
+          "PQ-7038",
+          "PQ-2880"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "PO / SO #",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1175,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "PO-49013",
+          "PO-44988",
+          "PO-23280",
+          "PO-22511"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "ASN/DN #",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 807,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "DN-1409",
+          "DN-2495",
+          "DN-3330",
+          "DN-1284"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Country",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 17,
+        "leading_trailing_ws_count": 63,
+        "sample_values": [
+          "Côte d'Ivoire",
+          "Zambia",
+          "Uganda",
+          "Vietnam"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Managed By",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "PMO - US",
+          "South Africa Field Office",
+          "Haiti Field Office"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Fulfill Via",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "leading_trailing_ws_count": 309,
+        "sample_values": [
+          "direct drop",
+          "Direct Drop",
+          "From RDC",
+          "FROM RDC"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Vendor INCO Term",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 9,
+        "leading_trailing_ws_count": 145,
+        "sample_values": [
+          "EXW",
+          "FCA",
+          "exw",
+          "CIP"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Shipment Mode",
+        "total_rows": 1250,
+        "empty_or_null_count": 51,
+        "missing_pct": 4.08,
+        "unique_count": 12,
+        "leading_trailing_ws_count": 446,
+        "sample_values": [
+          "Air",
+          "Truck",
+          "AIR",
+          "SEA"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "PQ First Sent to Client Date",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 965,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "08-May-13",
+          "05-Jun-13",
+          "23-Oct-13",
+          "2012-07-21"
+        ],
+        "detected_sentinels": {
+          "Pre-PQ Process": 92
+        },
+        "date_format_breakdown": {
+          "DD-Mon-YY": 642,
+          "ISO-8601 (YYYY-MM-DD)": 255,
+          "MM/DD/YYYY": 138,
+          "Non-Date / Sentinel": 92,
+          "YYYY/MM/DD": 123
+        }
+      },
+      {
+        "name": "PO Sent to Vendor Date",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1015,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "2013-05-16",
+          "12-Jun-13",
+          "14-Nov-13",
+          "2012/08/16"
+        ],
+        "detected_sentinels": {
+          "Date Not Captured": 28
+        },
+        "date_format_breakdown": {
+          "ISO-8601 (YYYY-MM-DD)": 289,
+          "DD-Mon-YY": 668,
+          "YYYY/MM/DD": 130,
+          "MM/DD/YYYY": 135,
+          "Non-Date / Sentinel": 28
+        }
+      },
+      {
+        "name": "Scheduled Delivery Date",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1014,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "15-Jul-13",
+          "23-Jul-13",
+          "2014-01-11",
+          "12-Nov-12"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {
+          "DD-Mon-YY": 722,
+          "ISO-8601 (YYYY-MM-DD)": 275,
+          "MM/DD/YYYY": 133,
+          "YYYY/MM/DD": 120
+        }
+      },
+      {
+        "name": "Delivered to Client Date",
+        "total_rows": 1250,
+        "empty_or_null_count": 24,
+        "missing_pct": 1.92,
+        "unique_count": 1016,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "2013-08-02",
+          "2013-07-29",
+          "09-Jan-14",
+          "02-Dec-12"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {
+          "ISO-8601 (YYYY-MM-DD)": 295,
+          "DD-Mon-YY": 660,
+          "MM/DD/YYYY": 142,
+          "YYYY/MM/DD": 129
+        }
+      },
+      {
+        "name": "Delivery Recorded Date",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1016,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "04-Aug-13",
+          "29-Jul-13",
+          "2014-01-10",
+          "05-Dec-12"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {
+          "DD-Mon-YY": 688,
+          "ISO-8601 (YYYY-MM-DD)": 289,
+          "MM/DD/YYYY": 140,
+          "YYYY/MM/DD": 133
+        }
+      },
+      {
+        "name": "Product Group",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "ARV",
+          "HRDT"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Sub Classification",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "Adult",
+          "HIV test",
+          "Pediatric"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Vendor",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 6,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "CIPLA LIMITED",
+          "Orgenics, Ltd",
+          "Trinity Biotech, Plc",
+          "Aurobindo Pharma Limited"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Item Description",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "Efavirenz 600mg, Tablets, 30 Tabs",
+          "Determine HIV-1/2 Ag/Ab Combo, 100 Tests",
+          "Nevirapine 10mg/ml, Oral Susp, 240ml",
+          "Tenofovir/Lamivudine 300/300mg, 30 Tabs"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Molecule/Test Type",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "Efavirenz",
+          "HIV 1/2",
+          "Nevirapine",
+          "TDF/3TC"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Brand",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "Generic",
+          "Determine"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Dosage",
+        "total_rows": 1250,
+        "empty_or_null_count": 292,
+        "missing_pct": 23.36,
+        "unique_count": 3,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "600mg",
+          "10mg/ml",
+          "300/300mg"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Dosage Form",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "Tablet",
+          "Test kit",
+          "Oral suspension"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Unit of Measure (Per Pack)",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 3,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "30",
+          "100",
+          "240"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Line Item Quantity",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1101,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "4703",
+          "1454",
+          "3558",
+          "6374"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Line Item Value",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 1165,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "22809.55",
+          "7051.9",
+          "313104.0",
+          "30913.9"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Pack Price",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "4.85",
+          "88.0",
+          "2.4",
+          "6.2"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Unit Price",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "0.1617",
+          "0.88",
+          "0.01",
+          "0.2067"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Manufacturing Site",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "Hetero Unit III Hyderabad IN",
+          "Alere Medical, Japan",
+          "ABBVIE Ludwigshafen Germany",
+          "Aurobindo Unit III, India"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "First Line Designation",
+        "total_rows": 1250,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 2,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "Yes",
+          "No"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Weight (Kilograms)",
+        "total_rows": 1250,
+        "empty_or_null_count": 30,
+        "missing_pct": 2.4,
+        "unique_count": 1081,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "381.9",
+          "See DN-2495 (ID#:11159)",
+          "764.0",
+          "760.3"
+        ],
+        "detected_sentinels": {
+          "See DN/ASN Reference": 266,
+          "Weight Captured Separately": 48,
+          "Currency/Unit Symbol Attached": 18
+        },
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Freight Cost (USD)",
+        "total_rows": 1250,
+        "empty_or_null_count": 53,
+        "missing_pct": 4.24,
+        "unique_count": 1064,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "1240.48",
+          "See DN-2495 (ID#:11159)",
+          "1184.28",
+          "3621.83"
+        ],
+        "detected_sentinels": {
+          "See DN/ASN Reference": 266,
+          "Freight Included in Commodity Cost": 12,
+          "Invoiced Separately": 19,
+          "Currency/Unit Symbol Attached": 22
+        },
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Line Item Insurance (USD)",
+        "total_rows": 1250,
+        "empty_or_null_count": 61,
+        "missing_pct": 4.88,
+        "unique_count": 1057,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "36.5",
+          "11.28",
+          "500.97",
+          "49.46"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      }
+    ]
+  },
+  "bts": {
+    "dataset_name": "US DOT BTS Border Crossing Benchmark",
+    "source_path": "E:\\week 1 intership\\data\\raw\\border_crossing_raw.csv",
+    "encoding_used": "utf-8-sig",
+    "row_count": 600,
+    "column_count": 10,
+    "columns": [
+      "Port Name",
+      "State",
+      "Port Code",
+      "Border",
+      "Date",
+      "Measure",
+      "Value",
+      "Latitude",
+      "Longitude",
+      "Point"
+    ],
+    "exact_duplicate_rows": 20,
+    "composite_key_columns": [
+      "Port Code",
+      "Date",
+      "Measure"
+    ],
+    "composite_key_duplicates": 124,
+    "preview_rows": [
+      {
+        "Port Name": "Detroit",
+        "State": "Michigan",
+        "Port Code": "3801",
+        "Border": "US-Canada Border",
+        "Date": "2024-09-01T00:00:00.000",
+        "Measure": "Rail Containers Loaded",
+        "Value": "8191",
+        "Latitude": "42.3314",
+        "Longitude": "-83.0458",
+        "Point": "POINT (-83.0458 42.3314)"
+      },
+      {
+        "Port Name": "Buffalo-Niagara Falls",
+        "State": "New York",
+        "Port Code": "0901",
+        "Border": "US-Canada Border",
+        "Date": "2024-07-01T00:00:00.000",
+        "Measure": "Truck Containers Loaded",
+        "Value": "49794",
+        "Latitude": "42.8864",
+        "Longitude": "-78.8784",
+        "Point": "POINT (-78.8784 42.8864)"
+      },
+      {
+        "Port Name": "El Paso",
+        "State": "Texas",
+        "Port Code": "2402",
+        "Border": "US-Mexico Border",
+        "Date": "2023-01-01T00:00:00.000",
+        "Measure": "Buses",
+        "Value": "1837",
+        "Latitude": "31.7619",
+        "Longitude": "-106.485",
+        "Point": "POINT (-106.485 31.7619)"
+      },
+      {
+        "Port Name": "Detroit",
+        "State": "Michigan",
+        "Port Code": "3801",
+        "Border": "US-Canada Border",
+        "Date": "2023-04-01T00:00:00.000",
+        "Measure": "Truck Containers Loaded",
+        "Value": "63463",
+        "Latitude": "42.3314",
+        "Longitude": "-83.0458",
+        "Point": "POINT (-83.0458 42.3314)"
+      },
+      {
+        "Port Name": "Otay Mesa",
+        "State": "California",
+        "Port Code": "2506",
+        "Border": "US-Mexico",
+        "Date": "2023-12-01T00:00:00.000",
+        "Measure": "Truck Containers Empty",
+        "Value": "38249",
+        "Latitude": "32.5503",
+        "Longitude": "-116.9389",
+        "Point": "POINT (-116.9389 32.5503)"
+      }
+    ],
+    "column_profiles": [
+      {
+        "name": "Port Name",
+        "total_rows": 600,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 6,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "Detroit",
+          "Buffalo-Niagara Falls",
+          "El Paso",
+          "Otay Mesa"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "State",
+        "total_rows": 600,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 5,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "Michigan",
+          "New York",
+          "Texas",
+          "California"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Port Code",
+        "total_rows": 600,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 7,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "3801",
+          "0901",
+          "2402",
+          "2506"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Border",
+        "total_rows": 600,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 4,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "US-Canada Border",
+          "US-Mexico Border",
+          "US-Mexico",
+          "us-mexico border"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Date",
+        "total_rows": 600,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 48,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "2024-09-01T00:00:00.000",
+          "2024-07-01T00:00:00.000",
+          "2023-01-01T00:00:00.000",
+          "2023-04-01T00:00:00.000"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {
+          "ISO-8601 (YYYY-MM-DD)": 495,
+          "Mon YYYY": 105
+        }
+      },
+      {
+        "name": "Measure",
+        "total_rows": 600,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 6,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "Rail Containers Loaded",
+          "Truck Containers Loaded",
+          "Buses",
+          "Truck Containers Empty"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Value",
+        "total_rows": 600,
+        "empty_or_null_count": 31,
+        "missing_pct": 5.17,
+        "unique_count": 550,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "8191",
+          "49794",
+          "1837",
+          "63463"
+        ],
+        "detected_sentinels": {
+          "Thousand-Separator Formatting": 45
+        },
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Latitude",
+        "total_rows": 600,
+        "empty_or_null_count": 0,
+        "missing_pct": 0.0,
+        "unique_count": 12,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "42.3314",
+          "42.8864",
+          "31.7619",
+          "32.5503"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Longitude",
+        "total_rows": 600,
+        "empty_or_null_count": 11,
+        "missing_pct": 1.83,
+        "unique_count": 6,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "-83.0458",
+          "-78.8784",
+          "-106.485",
+          "-116.9389"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      },
+      {
+        "name": "Point",
+        "total_rows": 600,
+        "empty_or_null_count": 35,
+        "missing_pct": 5.83,
+        "unique_count": 6,
+        "leading_trailing_ws_count": 0,
+        "sample_values": [
+          "POINT (-83.0458 42.3314)",
+          "POINT (-78.8784 42.8864)",
+          "POINT (-106.485 31.7619)",
+          "POINT (-116.9389 32.5503)"
+        ],
+        "detected_sentinels": {},
+        "date_format_breakdown": {}
+      }
+    ]
+  }
+}

@@ -1,0 +1,430 @@
+Port Name,State,Port Code,Border,Date,Measure,Value,Latitude,Longitude,Point,value_imputed_flag,value_anomaly_flag
+Detroit,Michigan,3801,US-Canada Border,2024-09-01,Rail Containers Loaded,8191,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-07-01,Truck Containers Loaded,49794,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-01-01,Buses,1837,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-04-01,Truck Containers Loaded,63463,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-12-01,Truck Containers Empty,38249,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-07-01,Rail Containers Loaded,4312,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-06-01,Rail Containers Loaded,21722,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-12-01,Truck Containers Loaded,43809,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-04-01,Truck Containers Empty,60093,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-08-01,Rail Containers Loaded,10739,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-06-01,Trains,2914,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-08-01,Trains,35064,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-05-01,Truck Containers Empty,48299,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-05-01,Buses,26054,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-06-01,Trains,6992,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-06-01,Truck Containers Empty,56989,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Blaine,Washington,3004,US-Canada Border,2023-08-01,Buses,859,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-08-01,Truck Containers Empty,64314,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-09-01,Trucks,34397,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-01-01,Rail Containers Loaded,22430,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-02-01,Buses,5317,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-04-01,Rail Containers Loaded,4276,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-10-01,Trucks,57436,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-12-01,Buses,9083,42.3314,-83.0458,POINT (-83.0458 42.3314),True,True
+Laredo,Texas,2304,US-Mexico Border,2023-08-01,Trucks,44910,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-11-01,Truck Containers Loaded,37731,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-01-01,Truck Containers Empty,62707,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-07-01,Trucks,51521,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-10-01,Truck Containers Empty,30639,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Blaine,Washington,3004,US-Canada Border,2024-05-01,Rail Containers Loaded,22313,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-08-01,Truck Containers Empty,40917,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-08-01,Truck Containers Loaded,29209,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-06-01,Buses,14316,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-08-01,Truck Containers Loaded,44295,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-05-01,Buses,9161,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-04-01,Trucks,9010,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-08-01,Trains,13956,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-06-01,Truck Containers Empty,59333,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-11-01,Truck Containers Loaded,38348,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-10-01,Trains,21501,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-03-01,Buses,2622,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-11-01,Rail Containers Loaded,7942,42.8864,-78.8784,POINT (-78.8784 42.8864),True,False
+Blaine,Washington,3004,US-Canada Border,2023-09-01,Buses,3845,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-11-01,Truck Containers Loaded,52573,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-03-01,Truck Containers Loaded,29826,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-07-01,Trucks,48155,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-12-01,Rail Containers Loaded,17845,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-09-01,Trains,22926,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-01-01,Trucks,30718,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Blaine,Washington,3004,US-Canada Border,2023-01-01,Rail Containers Loaded,1205,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Blaine,Washington,3004,US-Canada Border,2023-11-01,Rail Containers Loaded,8486,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Blaine,Washington,3004,US-Canada Border,2023-02-01,Trains,17061,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-04-01,Rail Containers Loaded,18822,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-04-01,Buses,4317,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-07-01,Trucks,40049,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Blaine,Washington,3004,US-Canada Border,2023-05-01,Rail Containers Loaded,6479,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-07-01,Rail Containers Loaded,4222,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-11-01,Trains,20607,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-09-01,Buses,10353,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-09-01,Buses,26550,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-11-01,Truck Containers Empty,29348,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-07-01,Rail Containers Loaded,22642,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-04-01,Trains,17359,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-11-01,Rail Containers Loaded,110,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-08-01,Buses,154,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-05-01,Truck Containers Loaded,36931,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-12-01,Truck Containers Empty,17193,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-04-01,Truck Containers Loaded,57116,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-01-01,Rail Containers Loaded,3260,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Blaine,Washington,3004,US-Canada Border,2023-05-01,Trucks,28652,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-12-01,Truck Containers Empty,41074,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-11-01,Buses,5255,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-12-01,Rail Containers Loaded,3672,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Blaine,Washington,3004,US-Canada Border,2024-09-01,Trains,17050,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Blaine,Washington,3004,US-Canada Border,2024-11-01,Trucks,45411,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-08-01,Truck Containers Empty,27986,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-08-01,Truck Containers Loaded,49347,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-01-01,Trains,20014,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-12-01,Trains,7689,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-10-01,Truck Containers Loaded,61399,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-07-01,Truck Containers Empty,30732,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-05-01,Truck Containers Loaded,39309,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-09-01,Truck Containers Loaded,43278,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-09-01,Trucks,30177,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Blaine,Washington,3004,US-Canada Border,2023-02-01,Buses,17486,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-06-01,Rail Containers Loaded,10687,42.3314,-83.0458,POINT (-83.0458 42.3314),True,False
+El Paso,Texas,2402,US-Mexico Border,2023-05-01,Trains,5372,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-09-01,Trains,26633,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Blaine,Washington,3004,US-Canada Border,2024-08-01,Rail Containers Loaded,5465,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Blaine,Washington,3004,US-Canada Border,2024-02-01,Trucks,14561,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-09-01,Trains,21352,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-01-01,Truck Containers Empty,90334,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-05-01,Trains,36456,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-11-01,Rail Containers Loaded,8910,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-10-01,Truck Containers Loaded,41346,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-06-01,Rail Containers Loaded,13516,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-05-01,Truck Containers Loaded,54613,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-10-01,Trucks,49242,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Blaine,Washington,3004,US-Canada Border,2024-09-01,Truck Containers Empty,62506,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-04-01,Truck Containers Empty,57390,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-10-01,Truck Containers Empty,29759,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Blaine,Washington,3004,US-Canada Border,2024-12-01,Trains,1512,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-04-01,Trucks,40049,32.5503,-116.9389,POINT (-116.9389 32.5503),True,False
+Laredo,Texas,2304,US-Mexico Border,2024-09-01,Truck Containers Loaded,37239,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-01-01,Trucks,63672,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-12-01,Truck Containers Empty,58356,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-07-01,Truck Containers Loaded,31516,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-04-01,Trucks,35904,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-03-01,Truck Containers Empty,31994,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-10-01,Buses,12825,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-06-01,Rail Containers Loaded,17319,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-06-01,Truck Containers Loaded,38302,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-04-01,Trains,3818,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-02-01,Rail Containers Loaded,10553,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Blaine,Washington,3004,US-Canada Border,2024-05-01,Buses,22019,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-01-01,Rail Containers Loaded,11951,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-05-01,Trains,8680,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-01-01,Trucks,62822,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-12-01,Truck Containers Empty,11713,31.7619,-106.4850,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-09-01,Truck Containers Empty,30249,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-01-01,Buses,12038,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-11-01,Truck Containers Empty,13896,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-02-01,Trucks,11744,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-07-01,Truck Containers Loaded,32892,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-11-01,Rail Containers Loaded,4902,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-10-01,Truck Containers Loaded,64439,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Blaine,Washington,3004,US-Canada Border,2024-05-01,Trucks,50743,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-07-01,Truck Containers Loaded,45269,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-09-01,Buses,32505,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-07-01,Rail Containers Loaded,13962,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Blaine,Washington,3004,US-Canada Border,2023-12-01,Rail Containers Loaded,32811,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-09-01,Truck Containers Empty,16328,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-05-01,Trucks,21131,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Blaine,Washington,3004,US-Canada Border,2023-06-01,Rail Containers Loaded,13909,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-06-01,Trucks,36473,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-09-01,Truck Containers Loaded,40479,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-01-01,Truck Containers Loaded,20894,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-07-01,Truck Containers Empty,66733,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-07-01,Truck Containers Empty,20869,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-11-01,Buses,2256,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Blaine,Washington,3004,US-Canada Border,2024-11-01,Rail Containers Loaded,29954,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-01-01,Truck Containers Empty,59776,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-08-01,Truck Containers Loaded,42483,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-12-01,Truck Containers Loaded,34475,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Blaine,Washington,3004,US-Canada Border,2023-05-01,Trains,1452,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-07-01,Rail Containers Loaded,5190,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-10-01,Buses,5864,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Blaine,Washington,3004,US-Canada Border,2024-05-01,Trains,21464,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-07-01,Truck Containers Empty,43987,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-10-01,Trains,20370,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-04-01,Buses,32076,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-08-01,Buses,13843,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-03-01,Trucks,28526,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-10-01,Rail Containers Loaded,23018,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-09-01,Buses,5936,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-02-01,Truck Containers Loaded,26633,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-07-01,Buses,14054,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-11-01,Trucks,17632,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Blaine,Washington,3004,US-Canada Border,2023-06-01,Trucks,28767,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-09-01,Buses,14156,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Blaine,Washington,3004,US-Canada Border,2023-10-01,Trains,291,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-05-01,Rail Containers Loaded,14051,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-03-01,Truck Containers Empty,75701,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-07-01,Truck Containers Loaded,28980,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-02-01,Trucks,46143,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-05-01,Buses,9576,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-10-01,Trains,22578,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-02-01,Truck Containers Empty,13003,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-02-01,Trucks,61121,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-06-01,Buses,6624,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-05-01,Rail Containers Loaded,2642,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-02-01,Trains,17274,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-02-01,Trains,5926,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-10-01,Rail Containers Loaded,13343,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-09-01,Rail Containers Loaded,7942,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-10-01,Truck Containers Empty,74597,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-04-01,Rail Containers Loaded,13638,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-03-01,Truck Containers Loaded,50516,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-05-01,Truck Containers Empty,43835,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-12-01,Trains,299,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Blaine,Washington,3004,US-Canada Border,2023-09-01,Trucks,36899,48.9937,-122.7471,POINT (-122.7471 48.9937),True,True
+El Paso,Texas,2402,US-Mexico Border,2023-01-01,Truck Containers Loaded,43323,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Blaine,Washington,3004,US-Canada Border,2024-03-01,Truck Containers Loaded,44168,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-06-01,Trucks,62533,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-08-01,Trucks,54659,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Blaine,Washington,3004,US-Canada Border,2023-08-01,Truck Containers Loaded,27315,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-11-01,Trucks,23144,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-12-01,Trains,796,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-06-01,Truck Containers Loaded,18085,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-11-01,Trains,7640,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-10-01,Trucks,53489,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-05-01,Trucks,54206,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-12-01,Rail Containers Loaded,789,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-05-01,Rail Containers Loaded,26700,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-04-01,Truck Containers Loaded,37100,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-04-01,Trains,3472,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-01-01,Trains,6292,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-09-01,Buses,10178,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-08-01,Truck Containers Empty,59884,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-08-01,Trains,5327,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-06-01,Truck Containers Loaded,24528,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-12-01,Rail Containers Loaded,11151,31.7619,-106.485,POINT (-106.485 31.7619),True,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-03-01,Trucks,50392,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-03-01,Trains,15575,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Blaine,Washington,3004,US-Canada Border,2024-03-01,Buses,1744,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-07-01,Trains,13316,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-06-01,Rail Containers Loaded,25793,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-03-01,Truck Containers Loaded,40549,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-05-01,Truck Containers Loaded,26315,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-05-01,Truck Containers Empty,34798,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-01-01,Trains,8183,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Blaine,Washington,3004,US-Canada Border,2024-05-01,Truck Containers Empty,42638,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Blaine,Washington,3004,US-Canada Border,2024-07-01,Trains,3185,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-02-01,Rail Containers Loaded,14602,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Blaine,Washington,3004,US-Canada Border,2024-10-01,Truck Containers Empty,50306,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Blaine,Washington,3004,US-Canada Border,2023-01-01,Buses,2408,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Blaine,Washington,3004,US-Canada Border,2023-05-01,Buses,5851,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-03-01,Trucks,40049,32.5503,-116.9389,POINT (-116.9389 32.5503),True,True
+Detroit,Michigan,3801,US-Canada Border,2024-07-01,Buses,13580,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-08-01,Rail Containers Loaded,4921,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-01-01,Truck Containers Loaded,34667,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-02-01,Trains,8680,42.8864,-78.8784,POINT (-78.8784 42.8864),True,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-11-01,Trucks,32885,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Blaine,Washington,3004,US-Canada Border,2023-04-01,Buses,5302,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-11-01,Rail Containers Loaded,9512,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-02-01,Trains,17274,31.7619,-106.485,POINT (-106.485 31.7619),True,False
+El Paso,Texas,2402,US-Mexico Border,2023-06-01,Rail Containers Loaded,21772,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-05-01,Trucks,56354,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-06-01,Truck Containers Loaded,47768,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-07-01,Trains,20420,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Blaine,Washington,3004,US-Canada Border,2024-06-01,Rail Containers Loaded,13837,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-06-01,Buses,11361,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-08-01,Trains,1951,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-07-01,Truck Containers Loaded,65355,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-07-01,Rail Containers Loaded,8166,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-12-01,Truck Containers Loaded,45091,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-04-01,Truck Containers Empty,64623,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Blaine,Washington,3004,US-Canada Border,2024-02-01,Trains,5934,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-03-01,Trains,2368,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-04-01,Buses,32100,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-03-01,Truck Containers Empty,49492,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-03-01,Truck Containers Loaded,44790,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Blaine,Washington,3004,US-Canada Border,2023-11-01,Truck Containers Loaded,39129,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-04-01,Buses,24867,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-08-01,Truck Containers Empty,32162,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-08-01,Rail Containers Loaded,10687,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-07-01,Trucks,49556,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-04-01,Rail Containers Loaded,31289,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-09-01,Trains,8333,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-11-01,Truck Containers Empty,27602,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-12-01,Trucks,27619,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-10-01,Buses,21381,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-11-01,Truck Containers Loaded,75615,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-04-01,Trains,43212,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-09-01,Rail Containers Loaded,13703,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Blaine,Washington,3004,US-Canada Border,2024-06-01,Truck Containers Empty,39655,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-03-01,Trains,6580,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-04-01,Truck Containers Loaded,61386,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-03-01,Trucks,32543,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-01-01,Buses,5246,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-02-01,Truck Containers Empty,50534,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-04-01,Trains,7689,32.5503,-116.9389,POINT (-116.9389 32.5503),True,False
+Laredo,Texas,2304,US-Mexico Border,2023-09-01,Trucks,44910,27.5036,-99.5075,POINT (-99.5075 27.5036),True,False
+Detroit,Michigan,3801,US-Canada Border,2024-01-01,Buses,6461,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-12-01,Trucks,56265,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-08-01,Buses,4081,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-01-01,Truck Containers Empty,57859,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Blaine,Washington,3004,US-Canada Border,2024-12-01,Trucks,64950,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-08-01,Truck Containers Loaded,37485,27.5036,-99.5075,POINT (-99.5075 27.5036),True,True
+Blaine,Washington,3004,US-Canada Border,2024-01-01,Buses,2831,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-07-01,Trains,10113,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-04-01,Buses,3667,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-04-01,Trucks,50003,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-02-01,Trains,29978,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-01-01,Truck Containers Loaded,41651,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-01-01,Truck Containers Loaded,39153,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-01-01,Trains,41967,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Blaine,Washington,3004,US-Canada Border,2024-12-01,Truck Containers Empty,33288,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-10-01,Trucks,72493,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-06-01,Trucks,32257,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-07-01,Truck Containers Loaded,43183,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-07-01,Trucks,29092,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-11-01,Truck Containers Empty,54339,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-03-01,Rail Containers Loaded,8276,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Blaine,Washington,3004,US-Canada Border,2024-02-01,Truck Containers Empty,41146,48.9937,-122.7471,POINT (-122.7471 48.9937),True,True
+Blaine,Washington,3004,US-Canada Border,2023-03-01,Truck Containers Loaded,43532,48.9937,-122.7471,POINT (-122.7471 48.9937),True,False
+El Paso,Texas,2402,US-Mexico Border,2024-08-01,Rail Containers Loaded,11299,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Blaine,Washington,3004,US-Canada Border,2023-02-01,Rail Containers Loaded,25258,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-05-01,Trains,5051,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-04-01,Truck Containers Loaded,37587,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-12-01,Truck Containers Loaded,37111,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-11-01,Buses,29521,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-11-01,Buses,34472,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-11-01,Trains,9870,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-05-01,Buses,2154,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-11-01,Truck Containers Loaded,34567,31.7619,-106.4850,POINT (-106.485 31.7619),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-09-01,Rail Containers Loaded,16963,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-02-01,Truck Containers Loaded,34384,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-10-01,Truck Containers Empty,43633,32.5503,-116.9389,POINT (-116.9389 32.5503),True,False
+Otay Mesa,California,2506,US-Mexico Border,2023-02-01,Trains,10061,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-05-01,Truck Containers Empty,19555,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-04-01,Truck Containers Empty,26520,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-12-01,Truck Containers Loaded,17767,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-02-01,Truck Containers Empty,44732,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-09-01,Truck Containers Loaded,48772,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-03-01,Trucks,40545,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Blaine,Washington,3004,US-Canada Border,2023-08-01,Trains,4560,48.9937,-122.7471,POINT (-122.7471 48.9937),True,True
+Blaine,Washington,3004,US-Canada Border,2023-11-01,Buses,9777,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-04-01,Truck Containers Empty,53306,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Blaine,Washington,3004,US-Canada Border,2023-09-01,Rail Containers Loaded,6638,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-06-01,Truck Containers Empty,60463,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-10-01,Buses,20104,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-02-01,Truck Containers Empty,36189,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-11-01,Truck Containers Empty,31348,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-09-01,Truck Containers Empty,30711,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Blaine,Washington,3004,US-Canada Border,2023-09-01,Truck Containers Loaded,39946,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-07-01,Trains,3818,27.5036,-99.5075,POINT (-99.5075 27.5036),True,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-10-01,Trucks,23546,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-01-01,Rail Containers Loaded,7319,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-06-01,Rail Containers Loaded,7337,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-12-01,Trains,201,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-12-01,Rail Containers Loaded,2179,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-12-01,Buses,2297,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-08-01,Buses,20511,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-04-01,Truck Containers Empty,46692,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-12-01,Trucks,36935,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Blaine,Washington,3004,US-Canada Border,2024-04-01,Buses,12859,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-11-01,Trucks,52104,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-04-01,Rail Containers Loaded,25244,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Blaine,Washington,3004,US-Canada Border,2023-10-01,Trucks,45031,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-06-01,Rail Containers Loaded,72,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-12-01,Buses,5408,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-09-01,Buses,23351,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-05-01,Rail Containers Loaded,11151,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-05-01,Truck Containers Empty,41895,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-11-01,Rail Containers Loaded,19032,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-12-01,Trucks,50517,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-02-01,Trucks,40361,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-09-01,Buses,9005,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-04-01,Trucks,32614,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-05-01,Buses,12632,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-10-01,Trains,5292,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Blaine,Washington,3004,US-Canada Border,2023-07-01,Trucks,27363,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Blaine,Washington,3004,US-Canada Border,2024-07-01,Truck Containers Empty,56321,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Blaine,Washington,3004,US-Canada Border,2024-01-01,Truck Containers Empty,41146,48.9937,-122.7471,POINT (-122.7471 48.9937),True,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-05-01,Truck Containers Empty,69713,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-09-01,Truck Containers Empty,45531,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-10-01,Rail Containers Loaded,13854,27.5036,-99.5075,POINT (-99.5075 27.5036),True,False
+Otay Mesa,California,2506,US-Mexico Border,2024-04-01,Truck Containers Empty,42594,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-05-01,Rail Containers Loaded,18640,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-07-01,Trains,13922,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-11-01,Rail Containers Loaded,12520,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-04-01,Trucks,33182,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-07-01,Trucks,44651,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-04-01,Buses,31845,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-06-01,Truck Containers Loaded,56679,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-01-01,Trucks,51478,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-01-01,Truck Containers Empty,66370,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-10-01,Rail Containers Loaded,7022,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Blaine,Washington,3004,US-Canada Border,2024-01-01,Truck Containers Loaded,54522,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-02-01,Truck Containers Loaded,38987,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-10-01,Trains,97,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-06-01,Truck Containers Empty,44672,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-06-01,Trains,2576,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-02-01,Truck Containers Empty,35310,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-07-01,Trucks,44714,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-02-01,Rail Containers Loaded,13259,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-01-01,Trucks,29176,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-09-01,Rail Containers Loaded,12241,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-01-01,Rail Containers Loaded,24889,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-07-01,Truck Containers Loaded,67305,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-10-01,Truck Containers Loaded,51900,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-03-01,Rail Containers Loaded,2317,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-07-01,Trains,8772,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-01-01,Trucks,5346,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-02-01,Rail Containers Loaded,25389,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-02-01,Truck Containers Empty,48213,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-08-01,Trucks,69192,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-11-01,Rail Containers Loaded,23991,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-04-01,Rail Containers Loaded,7905,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-12-01,Trucks,56819,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-10-01,Rail Containers Loaded,9864,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-12-01,Rail Containers Loaded,1383,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Blaine,Washington,3004,US-Canada Border,2024-07-01,Trucks,71824,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-07-01,Buses,8826,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-08-01,Trucks,52299,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-02-01,Buses,11002,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-09-01,Rail Containers Loaded,14976,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-04-01,Rail Containers Loaded,2443,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Blaine,Washington,3004,US-Canada Border,2023-12-01,Buses,37617,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-12-01,Buses,17085,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-06-01,Trucks,27985,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-11-01,Trains,8752,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-06-01,Buses,3262,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-02-01,Trucks,55737,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2024-12-01,Rail Containers Loaded,27988,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Blaine,Washington,3004,US-Canada Border,2023-07-01,Truck Containers Loaded,52713,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-08-01,Truck Containers Loaded,39411,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Blaine,Washington,3004,US-Canada Border,2023-05-01,Truck Containers Empty,25366,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-10-01,Truck Containers Empty,48684,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-09-01,Rail Containers Loaded,6699,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-03-01,Truck Containers Loaded,33800,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-03-01,Buses,10262,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Detroit,Michigan,3801,US-Canada Border,2024-06-01,Truck Containers Loaded,33575,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-03-01,Truck Containers Loaded,50148,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-09-01,Trucks,33071,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-03-01,Truck Containers Empty,28764,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Blaine,Washington,3004,US-Canada Border,2024-09-01,Trucks,22192,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-11-01,Buses,8654,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-06-01,Rail Containers Loaded,25833,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-03-01,Buses,2043,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-10-01,Truck Containers Empty,46063,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-02-01,Buses,13434,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-12-01,Buses,4461,42.8864,-78.8784,POINT (-78.8784 42.8864),True,False
+Blaine,Washington,3004,US-Canada Border,2023-07-01,Rail Containers Loaded,1580,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-11-01,Trucks,52856,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Blaine,Washington,3004,US-Canada Border,2024-08-01,Truck Containers Empty,26475,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Blaine,Washington,3004,US-Canada Border,2023-03-01,Buses,10067,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-04-01,Rail Containers Loaded,8275,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+El Paso,Texas,2402,US-Mexico Border,2023-12-01,Trains,24098,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Otay Mesa,California,2506,US-Mexico Border,2024-06-01,Truck Containers Empty,60391,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-08-01,Rail Containers Loaded,3680,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Laredo,Texas,2304,US-Mexico Border,2023-05-01,Buses,7964,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+El Paso,Texas,2402,US-Mexico Border,2024-01-01,Trucks,28234,31.7619,-106.485,POINT (-106.485 31.7619),False,False
+Otay Mesa,California,2506,US-Mexico Border,2023-04-01,Trains,7206,32.5503,-116.9389,POINT (-116.9389 32.5503),False,False
+Detroit,Michigan,3801,US-Canada Border,2023-07-01,Buses,6300,42.3314,-83.0458,POINT (-83.0458 42.3314),False,False
+Laredo,Texas,2304,US-Mexico Border,2024-02-01,Rail Containers Loaded,3902,27.5036,-99.5075,POINT (-99.5075 27.5036),False,False
+Buffalo-Niagara Falls,New York,0901,US-Canada Border,2023-12-01,Trains,8076,42.8864,-78.8784,POINT (-78.8784 42.8864),False,False
+Blaine,Washington,3004,US-Canada Border,2024-05-01,Truck Containers Loaded,43532,48.9937,-122.7471,POINT (-122.7471 48.9937),False,False

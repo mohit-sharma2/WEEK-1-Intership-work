@@ -1,0 +1,46 @@
+{
+  "scms": {
+    "dataset_name": "SCMS Logistics Shipment Benchmark",
+    "raw_rows": 1250,
+    "exact_duplicates_removed": 35,
+    "composite_key_duplicates_removed": 15,
+    "whitespace_cells_trimmed": 1307,
+    "categorical_values_standardized": 1525,
+    "dates_standardized_to_iso": 5864,
+    "date_sentinels_handled": 115,
+    "chronological_anomalies_flagged": 20,
+    "numeric_currency_or_unit_cleaned": 37,
+    "bundled_asn_references_isolated": 516,
+    "freight_included_in_commodity_flagged": 10,
+    "missing_values_imputed": 207,
+    "negative_values_corrected": 0,
+    "geospatial_coords_repaired": 0,
+    "wkt_points_reconstructed": 0,
+    "outliers_flagged_iqr": 55,
+    "cleaned_rows": 1200,
+    "notes": [
+      "Freight IQR upper fence: $11,544.97"
+    ]
+  },
+  "bts": {
+    "dataset_name": "US DOT BTS Border Crossing Benchmark",
+    "raw_rows": 600,
+    "exact_duplicates_removed": 20,
+    "composite_key_duplicates_removed": 151,
+    "whitespace_cells_trimmed": 0,
+    "categorical_values_standardized": 204,
+    "dates_standardized_to_iso": 600,
+    "date_sentinels_handled": 0,
+    "chronological_anomalies_flagged": 0,
+    "numeric_currency_or_unit_cleaned": 29,
+    "bundled_asn_references_isolated": 0,
+    "freight_included_in_commodity_flagged": 0,
+    "missing_values_imputed": 20,
+    "negative_values_corrected": 6,
+    "geospatial_coords_repaired": 14,
+    "wkt_points_reconstructed": 19,
+    "outliers_flagged_iqr": 0,
+    "cleaned_rows": 429,
+    "notes": []
+  }
+}
